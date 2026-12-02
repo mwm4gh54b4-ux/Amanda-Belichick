@@ -60,6 +60,10 @@
  "avatar": null,
  "company_id": null,
  "league_id": "994439790072279040",
+ "shard": 66,
+ "season": "2023",
+ "season_type": "regular",
+ "sport": "nfl",
  "scoring_settings": {
   "sack": 1.0,
   "fgm_40_49": 4.0,
@@ -119,10 +123,6 @@
   "st_ff": 1.0,
   "idp_tkl_ast": 0.0
  },
- "season": "2023",
- "season_type": "regular",
- "shard": 66,
- "sport": "nfl",
  "last_message_id": "1048172513772761088",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
@@ -132,8 +132,8 @@
  "last_message_text_map": null,
  "last_message_time": 1704266310689,
  "last_pinned_message_id": null,
- "draft_id": "994460673474191360",
  "last_read_id": null,
+ "draft_id": "994460673474191360",
  "previous_league_id": "0",
  "roster_positions": [
   "QB",

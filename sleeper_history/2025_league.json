@@ -63,6 +63,9 @@
  "avatar": null,
  "company_id": null,
  "league_id": "1256644178943688704",
+ "sport": "nfl",
+ "season_type": "regular",
+ "season": "2025",
  "scoring_settings": {
   "sack": 1.0,
   "fgm_40_49": 4.0,
@@ -112,11 +115,8 @@
   "pts_allow_7_13": 4.0,
   "st_ff": 1.0
  },
- "season": "2025",
- "season_type": "regular",
- "sport": "nfl",
- "last_message_id": "1312002769669865472",
  "shard": 921,
+ "last_message_id": "1312002769669865472",
  "last_author_avatar": null,
  "last_author_display_name": "sys",
  "last_author_id": "166666666666666666",
@@ -128,9 +128,9 @@
  "draft_id": "1256644178956259328",
  "last_read_id": null,
  "previous_league_id": "1124121044685656064",
- "group_id": null,
  "bracket_id": 1304408211218006016,
  "bracket_overrides_id": null,
+ "group_id": null,
  "roster_positions": [
   "QB",
   "RB",
